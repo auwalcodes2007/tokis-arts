@@ -1,0 +1,13 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor temporary files
+*.swp
+*.swo
+.vscode/*.log
+
+# Local environment and logs
+.env
+.env.*
+*.log

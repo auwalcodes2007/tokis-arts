@@ -1,0 +1,59 @@
+/*
+ * Foundation styles only. Neutral defaults are placeholders, not a final brand identity.
+ * Update the tokens after the visual direction and accessibility requirements are approved.
+ */
+
+:root {
+  /* Neutral/accessibility defaults; replace brand-facing values after approval. */
+  --color-text: #1f2933;
+  --color-background: #ffffff;
+  --color-border: #d1d5db;
+  --color-focus: #005fcc;
+
+  /* System fonts avoid external requests until type choices are approved. */
+  --font-family-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-size-base: 1rem;
+  --line-height-base: 1.5;
+
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+
+  /* Reference tokens; use matching literal values in media queries. */
+  --breakpoint-medium: 48rem;
+  --breakpoint-large: 64rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text);
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  line-height: var(--line-height-base);
+}
+
+:focus-visible {
+  outline: 0.2rem solid var(--color-focus);
+  outline-offset: 0.2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
