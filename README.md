@@ -1,11 +1,11 @@
 # Tokis Arts
 
-A custom-coded website foundation using semantic HTML, CSS, and vanilla JavaScript. No framework, package manager, or third-party dependency is required.
+A custom-coded editorial concept homepage using semantic HTML, CSS, and vanilla JavaScript. No framework, package manager, build step, or third-party dependency is required.
 
 ## Local preview
 
 1. Open this folder in VS Code.
-2. Start a local static server from the project root:
+2. From the project root, start a local static server:
 
    ```sh
    python3 -m http.server 8000
@@ -13,16 +13,18 @@ A custom-coded website foundation using semantic HTML, CSS, and vanilla JavaScri
 
 3. Visit <http://localhost:8000> in a browser. Stop the server with `Ctrl+C`.
 
-Alternatively, open `index.html` directly in a browser. A local server is recommended for consistent asset loading and future browser features.
+Alternatively, open `index.html` directly in a browser. A local server is recommended for consistent asset loading.
 
 ## Project layout
 
-- `index.html` — document metadata and semantic page landmarks.
-- `assets/css/styles.css` — neutral foundation styles and replaceable design tokens.
-- `assets/js/main.js` — reserved for small, necessary progressive enhancements.
-- `assets/images/` — approved, optimized photographic and illustration assets.
+- `index.html` — homepage content, semantic landmarks, and the demo enquiry form.
+- `assets/css/styles.css` — palette tokens, editorial layouts, responsive rules, and accessibility states.
+- `assets/js/main.js` — mobile navigation and a local-only demo form confirmation.
+- `assets/images/` — locally stored, optimized WebP imagery used by the homepage.
 - `assets/icons/` — approved icons, logo assets, and favicon files.
 
-## Content and design
+## Demo scope
 
-The page intentionally contains no business copy or visual design. Add only facts and assets approved by Tokis Arts. Replace the neutral CSS defaults after the brand direction is confirmed. Keep core content and navigation usable without JavaScript.
+This is a proposed visual and copy concept, not a factual company profile. The gallery is explicitly illustrative and does not represent completed Tokis Arts projects. The sample copy does not assert company history, clients, awards, qualifications, certifications, or contact details.
+
+The enquiry form is a visual demonstration only. It has no backend or submission endpoint; with JavaScript enabled, submitting valid fields displays a confirmation that details were not sent or saved. Without JavaScript, the submit button remains disabled, so no form submission is possible. The responsive menu and demo confirmation are the only interactive behaviors.
