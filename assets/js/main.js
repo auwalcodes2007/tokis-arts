@@ -8,6 +8,7 @@ const formStatus = document.querySelector("#form-status");
 if (menuToggle && primaryMenu) {
 	menuToggle.closest(".site-header").classList.add("has-mobile-menu");
 	menuToggle.hidden = false;
+	const mobileNavigation = window.matchMedia("(max-width: 680px)");
 
 	const setMenuOpen = (isOpen) => {
 		menuToggle.setAttribute("aria-expanded", String(isOpen));
@@ -29,6 +30,12 @@ if (menuToggle && primaryMenu) {
 		if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
 			setMenuOpen(false);
 			menuToggle.focus();
+		}
+	});
+
+	mobileNavigation.addEventListener("change", (event) => {
+		if (!event.matches) {
+			setMenuOpen(false);
 		}
 	});
 }
